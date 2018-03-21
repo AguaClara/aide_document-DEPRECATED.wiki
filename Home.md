@@ -1,1 +1,1 @@
-Welcome to the aide_document wiki!
+Welcome to the `aide_document` wiki! Here, you can find more detailed instructions on using the package, as well as general information about the team. As usual, instructions for installing and editing the package can be found in `README.md` and `CONTRIBUTING.md`, respectively.
