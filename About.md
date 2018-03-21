@@ -13,4 +13,4 @@ The AIDE Document sub-team's goals for the Spring 2018 semester are to use Jinja
 
 # Previous Goals/Teams
 
-Feel free to keep the contact info of up to three previous teams here! It'll be a great resource for future teams to know who to contact regarding older problems.
+Feel free to keep the info of previous teams here! It'll be a great resource for future teams to know who to contact regarding older problems.
